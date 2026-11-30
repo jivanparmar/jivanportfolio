@@ -256,6 +256,27 @@
   .contact-card .val{color:var(--green); font-size:0.95rem; word-break:break-word;}
   .contact-note{color:var(--text-dim); font-size:0.85rem; max-width:600px;}
 
+
+  /* CERT CARDS */
+  .cert-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:24px;}
+  .cert-card{
+    background:var(--bg-panel); border:1px solid var(--line); border-radius:8px;
+    overflow:hidden; display:flex; flex-direction:column; transition:.2s;
+  }
+  .cert-card:hover{border-color:var(--green-dim);}
+  .cert-thumb{display:block; background:#0d1712; border-bottom:1px solid var(--line); aspect-ratio:4/3; overflow:hidden;}
+  .cert-thumb img{width:100%; height:100%; object-fit:cover; object-position:top; display:block;}
+  .cert-info{padding:18px 20px 20px; display:flex; flex-direction:column; gap:6px; flex:1;}
+  .cert-issuer{color:var(--green); font-size:0.72rem; letter-spacing:1px;}
+  .cert-info h3{font-family:var(--sans); font-size:1.02rem; line-height:1.3; color:var(--text);}
+  .cert-date{color:var(--text-dim); font-size:0.78rem;}
+  .cert-link{
+    margin-top:auto; padding-top:12px; font-size:0.78rem; color:var(--green);
+  }
+  .cert-link a{border-bottom:1px solid var(--green-dim); padding-bottom:1px;}
+  .cert-link a:hover{color:#fff; border-color:#fff;}
+  .cert-link a:focus-visible, .cert-thumb:focus-visible{outline:2px solid var(--green); outline-offset:2px;}
+
   footer{
     padding:36px 24px; text-align:center; font-size:0.78rem; color:var(--text-dim);
   }
@@ -460,10 +481,95 @@
   <div class="wrap">
     <span class="eyebrow">// 05 . VALIDATED METRICS</span>
     <h2 class="sec-title">Certifications &amp; Credentials</h2>
-    <div class="cert-empty">
-      <div class="icon">▢</div>
-      <h3>No certifications added yet</h3>
-      <p>Certificates will appear here once added — this section is ready and waiting to log the first entry.</p>
+    <div class="cert-grid">
+      <article class="cert-card">
+        <a class="cert-thumb" href="assets/certificates/fortinet-threat-landscape.jpg" target="_blank" rel="noopener" aria-label="Open certificate: Introduction to the Threat Landscape 3.0">
+          <img src="assets/certificates/thumbs/fortinet-threat-landscape.jpg" alt="Introduction to the Threat Landscape 3.0 certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <span class="cert-issuer">Fortinet Training Institute</span>
+          <h3>Introduction to the Threat Landscape 3.0</h3>
+          <span class="cert-date">Completed July 22, 2026</span>
+          <span class="cert-link"><a href="assets/certificates/fortinet-threat-landscape.jpg" target="_blank" rel="noopener">View certificate</a></span>
+        </div>
+      </article>
+      <article class="cert-card">
+        <a class="cert-thumb" href="assets/certificates/fortinet-next-generation-firewall.pdf" target="_blank" rel="noopener" aria-label="Open certificate: Introduction to Next Generation Firewall 1.0">
+          <img src="assets/certificates/thumbs/fortinet-next-generation-firewall.jpg" alt="Introduction to Next Generation Firewall 1.0 certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <span class="cert-issuer">Fortinet Training Institute</span>
+          <h3>Introduction to Next Generation Firewall 1.0</h3>
+          <span class="cert-date">Completed July 24, 2026</span>
+          <span class="cert-link"><a href="assets/certificates/fortinet-next-generation-firewall.pdf" target="_blank" rel="noopener">View certificate</a></span>
+        </div>
+      </article>
+      <article class="cert-card">
+        <a class="cert-thumb" href="assets/certificates/deloitte-cyber-job-simulation.pdf" target="_blank" rel="noopener" aria-label="Open certificate: Cyber Job Simulation">
+          <img src="assets/certificates/thumbs/deloitte-cyber-job-simulation.jpg" alt="Cyber Job Simulation certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <span class="cert-issuer">Deloitte · via Forage</span>
+          <h3>Cyber Job Simulation</h3>
+          <span class="cert-date">Completed November 18, 2026</span>
+          <span class="cert-link"><a href="assets/certificates/deloitte-cyber-job-simulation.pdf" target="_blank" rel="noopener">View certificate</a></span>
+        </div>
+      </article>
+      <article class="cert-card">
+        <a class="cert-thumb" href="assets/certificates/deloitte-technology-job-simulation.pdf" target="_blank" rel="noopener" aria-label="Open certificate: Technology Job Simulation">
+          <img src="assets/certificates/thumbs/deloitte-technology-job-simulation.jpg" alt="Technology Job Simulation certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <span class="cert-issuer">Deloitte · via Forage</span>
+          <h3>Technology Job Simulation</h3>
+          <span class="cert-date">Completed November 18, 2026</span>
+          <span class="cert-link"><a href="assets/certificates/deloitte-technology-job-simulation.pdf" target="_blank" rel="noopener">View certificate</a></span>
+        </div>
+      </article>
+      <article class="cert-card">
+        <a class="cert-thumb" href="assets/certificates/deloitte-data-analytics-job-simulation.pdf" target="_blank" rel="noopener" aria-label="Open certificate: Data Analytics Job Simulation">
+          <img src="assets/certificates/thumbs/deloitte-data-analytics-job-simulation.jpg" alt="Data Analytics Job Simulation certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <span class="cert-issuer">Deloitte · via Forage</span>
+          <h3>Data Analytics Job Simulation</h3>
+          <span class="cert-date">Completed November 18, 2026</span>
+          <span class="cert-link"><a href="assets/certificates/deloitte-data-analytics-job-simulation.pdf" target="_blank" rel="noopener">View certificate</a></span>
+        </div>
+      </article>
+      <article class="cert-card">
+        <a class="cert-thumb" href="assets/certificates/aws-cloud-practitioner-essentials.pdf" target="_blank" rel="noopener" aria-label="Open certificate: AWS Cloud Practitioner Essentials">
+          <img src="assets/certificates/thumbs/aws-cloud-practitioner-essentials.jpg" alt="AWS Cloud Practitioner Essentials certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <span class="cert-issuer">AWS Training &amp; Certification</span>
+          <h3>AWS Cloud Practitioner Essentials</h3>
+          <span class="cert-date">Completed November 28, 2026</span>
+          <span class="cert-link"><a href="assets/certificates/aws-cloud-practitioner-essentials.pdf" target="_blank" rel="noopener">View certificate</a></span>
+        </div>
+      </article>
+      <article class="cert-card">
+        <a class="cert-thumb" href="assets/certificates/aws-technical-essentials.pdf" target="_blank" rel="noopener" aria-label="Open certificate: AWS Technical Essentials">
+          <img src="assets/certificates/thumbs/aws-technical-essentials.jpg" alt="AWS Technical Essentials certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <span class="cert-issuer">AWS Training &amp; Certification</span>
+          <h3>AWS Technical Essentials</h3>
+          <span class="cert-date">Completed November 28, 2026</span>
+          <span class="cert-link"><a href="assets/certificates/aws-technical-essentials.pdf" target="_blank" rel="noopener">View certificate</a></span>
+        </div>
+      </article>
+      <article class="cert-card">
+        <a class="cert-thumb" href="assets/certificates/mongodb-with-python.pdf" target="_blank" rel="noopener" aria-label="Open certificate: Using MongoDB with Python">
+          <img src="assets/certificates/thumbs/mongodb-with-python.jpg" alt="Using MongoDB with Python certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <span class="cert-issuer">MongoDB University</span>
+          <h3>Using MongoDB with Python</h3>
+          <span class="cert-date">Completed November 28, 2026</span>
+          <span class="cert-link"><a href="assets/certificates/mongodb-with-python.pdf" target="_blank" rel="noopener">View certificate</a></span>
+        </div>
+      </article>
     </div>
   </div>
 </section>
